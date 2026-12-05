@@ -1,0 +1,37 @@
+@page
+@model RefugioMascotas.Web.Pages.Mascotas.IndexModel
+@{ ViewData["Title"] = "Mascotas disponibles"; }
+
+<h1>@ViewData["Title"]</h1>
+
+<form method="get" class="mb-3">
+    <input asp-for="Busqueda" placeholder="Buscar por nombre" />
+    <button type="submit" class="btn btn-secondary">Buscar</button>
+    <a asp-page="Create" class="btn btn-primary">Nueva mascota</a>
+</form>
+
+<table class="table">
+    <tr>
+        <th>Nombre</th>
+        <th>Raza</th>
+        <th>Tipo</th>
+        <th>Edad</th>
+        <th>Cuota</th>
+        <th></th>
+    </tr>
+    @foreach (var p in Model.Pets)
+    {
+        <tr>
+            <td>@p.Name</td>
+            <td>@p.Breed</td>
+            <td>@p.Type</td>
+            <td>@p.Age</td>
+            <td>@p.CuotaAdopcion.ToString("C")</td>
+            <td class="text-nowrap">
+                <a asp-page="Edit" asp-route-id="@p.Id">Editar</a> ·
+                <a asp-page="/Prediccion/Index" asp-route-petId="@p.Id">Predecir</a> ·
+                <a asp-page="/Publicaciones/Index" asp-route-petId="@p.Id">Publicación IA</a>
+            </td>
+        </tr>
+    }
+</table>

@@ -1,0 +1,30 @@
+@page
+@model RefugioMascotas.Web.Pages.Adopciones.IndexModel
+@{ ViewData["Title"] = "Adopciones registradas"; }
+
+<h1>@ViewData["Title"]</h1>
+<p>@Model.Adopciones.Count adopciones · Total: @Model.Total.ToString("C")</p>
+
+<table class="table">
+    <tr>
+        <th>Folio</th>
+        <th>Fecha</th>
+        <th>Mascota</th>
+        <th>Adoptante</th>
+        <th>Kits</th>
+        <th>Cuota</th>
+        <th>Total</th>
+    </tr>
+    @foreach (var a in Model.Adopciones)
+    {
+        <tr>
+            <td>@a.Id</td>
+            <td>@a.Fecha.ToString("dd/MM/yyyy HH:mm")</td>
+            <td>@a.Pet?.Name</td>
+            <td>@a.AdopterName</td>
+            <td>@a.AccessoryKitCount</td>
+            <td>@a.CuotaAdopcion.ToString("C")</td>
+            <td>@a.Total.ToString("C")</td>
+        </tr>
+    }
+</table>

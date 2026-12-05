@@ -1,0 +1,138 @@
+@host = http://localhost:5080
+
+### Listado 200 
+GET {{host}}/api/mascotas
+
+### Búsqueda
+GET {{host}}/api/mascotas?busqueda=Ca
+
+### Búsqueda de una inactiva
+GET {{host}}/api/mascotas?busqueda=Lola
+
+### Por id 
+GET {{host}}/api/mascotas/1
+
+### Inactiva 404
+GET {{host}}/api/mascotas/6
+
+### Inexistente 404
+GET {{host}}/api/mascotas/999
+
+### Registro válido 201
+POST {{host}}/api/mascotas
+Content-Type: application/json
+
+{ "name": "Rex", "breed": "Dálmata", "age": 2, "type": "Perro",
+  "description": "Juguetón y sociable.", "cuotaAdopcion": 450, "costoAtencion": 900 }
+
+### Registro no válido 400
+POST {{host}}/api/mascotas
+Content-Type: application/json
+
+{ "name": "", "breed": "", "age": 50, "type": "Pez", "description": "", "cuotaAdopcion": -5 }
+
+### Adopción válida 201
+POST {{host}}/api/adopciones
+Content-Type: application/json
+
+{ "petId": 1, "accessoryKitCount": 2, "adopterName": "Sandra García" }
+
+### Adopción con mascota inactiva 400
+POST {{host}}/api/adopciones
+Content-Type: application/json
+
+{ "petId": 6, "accessoryKitCount": 1, "adopterName": "Sandra García" }
+
+### Adopción con mascota inexistente 400
+POST {{host}}/api/adopciones
+Content-Type: application/json
+
+{ "petId": 999, "accessoryKitCount": 1, "adopterName": "Sandra García" }
+
+# =====================================================================
+#  Funciones de datos e IA
+# =====================================================================
+
+### Análisis: series de las gráficas e interpretación 200
+GET {{host}}/api/analisis
+
+### Métricas del modelo de aprendizaje automático 200
+GET {{host}}/api/prediccion/metricas
+
+### Predicción de adopción
+POST {{host}}/api/prediccion
+Content-Type: application/json
+
+{ "nombre": "Pimienta", "tipo": "Gato", "edad": 1, "tamano": "Chico",
+  "esterilizado": true, "necesidadesEspeciales": false, "cuota": 300 }
+
+### Predicción - Caso 2: perro senior grande con necesidades especiales (se espera estancia prolongada)  200
+POST {{host}}/api/prediccion
+Content-Type: application/json
+
+{ "nombre": "Duque", "tipo": "Perro", "edad": 10, "tamano": "Grande",
+  "esterilizado": false, "necesidadesEspeciales": true, "cuota": 600 }
+
+### Predicción - mascota del catálogo 200
+POST {{host}}/api/prediccion
+Content-Type: application/json
+
+{ "petId": 3, "tipo": "Perro", "edad": 4, "tamano": "Grande",
+  "esterilizado": true, "necesidadesEspeciales": false, "cuota": 600 }
+
+### Predicción - entrada inválida 400
+POST {{host}}/api/prediccion
+Content-Type: application/json
+
+{ "tipo": "Pez", "edad": 50, "tamano": "Gigante", "cuota": -5 }
+
+### Documentos indexados 200
+GET {{host}}/api/documentos
+
+### Pregunta documental con modelo LOCAL (Qwen en Ollama) 200 
+POST {{host}}/api/documentos/preguntar
+Content-Type: application/json
+
+{ "pregunta": "Si la convivencia no funciona, ¿puedo devolver a la mascota y me reembolsan?", "modelo": "local" }
+
+### Pregunta documental - segundo ejemplo  200
+POST {{host}}/api/documentos/preguntar
+Content-Type: application/json
+
+{ "pregunta": "¿Qué incluye la cuota de adopción?", "modelo": "local" }
+
+### Pregunta fuera de los documentos 200
+POST {{host}}/api/documentos/preguntar
+Content-Type: application/json
+
+{ "pregunta": "¿Cuál es la capital de Francia?", "modelo": "local" }
+
+### Pregunta inválida 400
+POST {{host}}/api/documentos/preguntar
+Content-Type: application/json
+
+{ "pregunta": "", "modelo": "otro" }
+
+### Publicación con servicio EN LÍNEA (Groq)  200 (503 si falta la clave)
+POST {{host}}/api/publicaciones
+Content-Type: application/json
+
+{ "petId": 5, "tono": "Tierno", "modelo": "enlinea" }
+
+### Publicación para mascota inactiva  404
+POST {{host}}/api/publicaciones
+Content-Type: application/json
+
+{ "petId": 6, "tono": "Tierno", "modelo": "enlinea" }
+
+### Publicación inválida  400
+POST {{host}}/api/publicaciones
+Content-Type: application/json
+
+{ "petId": 0, "tono": "Enojado", "modelo": "enlinea" }
+
+### Historial guardado en SQLite  200
+GET {{host}}/api/consultas?limite=10
+
+### Predicciones guardadas en SQLite  200
+GET {{host}}/api/predicciones?limite=10

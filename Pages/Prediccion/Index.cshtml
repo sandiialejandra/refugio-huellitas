@@ -1,0 +1,203 @@
+@page
+@model RefugioMascotas.Web.Pages.Prediccion.IndexModel
+@{
+    ViewData["Title"] = "Predicción de adopción";
+    var m = Model.Metricas;
+}
+
+<h1>@ViewData["Title"]</h1>
+<p class="text-muted">
+    Modelo de aprendizaje automático que estima la probabilidad de que una mascota nueva se adopte en
+    <strong>30 días o menos</strong>. Sirve para detectar al ingresar a las mascotas que necesitarán más apoyo de difusión.
+</p>
+
+<div class="row g-4">
+    <div class="col-lg-5">
+        <div class="card tarjeta"><div class="card-body">
+            <h2 class="h6 card-title">Datos de la mascota nueva</h2>
+
+            <label class="form-label small mb-1" for="mascota">Cargar desde el catálogo (opcional)</label>
+            <select id="mascota" class="form-select mb-3">
+                <option value="">— Capturar manualmente —</option>
+                @foreach (var p in Model.Mascotas)
+                {
+                    <option value="@p.Id" data-nombre="@p.Name" data-tipo="@p.Type" data-edad="@p.Age"
+                            data-cuota="@p.CuotaAdopcion.ToString(System.Globalization.CultureInfo.InvariantCulture)">@p.Name (@p.Type, @p.Age años)</option>
+                }
+            </select>
+
+            <form id="formPrediccion" novalidate>
+                <div class="mb-2">
+                    <label class="form-label small mb-1" for="nombre">Nombre</label>
+                    <input id="nombre" class="form-control" placeholder="Ej. Firulais" />
+                </div>
+                <div class="row g-2 mb-2">
+                    <div class="col-6">
+                        <label class="form-label small mb-1" for="tipo">Tipo</label>
+                        <select id="tipo" class="form-select">
+                            <option value="">Selecciona…</option>
+                            <option>Perro</option>
+                            <option>Gato</option>
+                        </select>
+                    </div>
+                    <div class="col-6">
+                        <label class="form-label small mb-1" for="tamano">Talla</label>
+                        <select id="tamano" class="form-select">
+                            <option value="">Selecciona…</option>
+                            <option>Chico</option>
+                            <option>Mediano</option>
+                            <option>Grande</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row g-2 mb-2">
+                    <div class="col-6">
+                        <label class="form-label small mb-1" for="edad">Edad (años)</label>
+                        <input id="edad" type="number" class="form-control" />
+                    </div>
+                    <div class="col-6">
+                        <label class="form-label small mb-1" for="cuota">Cuota de adopción ($)</label>
+                        <input id="cuota" type="number" class="form-control" />
+                    </div>
+                </div>
+                <div class="form-check">
+                    <input id="esterilizado" type="checkbox" class="form-check-input" checked />
+                    <label class="form-check-label" for="esterilizado">Esterilizado</label>
+                </div>
+                <div class="form-check mb-3">
+                    <input id="especiales" type="checkbox" class="form-check-input" />
+                    <label class="form-check-label" for="especiales">Necesidades especiales</label>
+                </div>
+                <button type="submit" class="btn btn-primary">Predecir</button>
+                <button type="button" id="btnInvalida" class="btn btn-outline-secondary">Probar entrada inválida</button>
+            </form>
+        </div></div>
+
+        <div class="card tarjeta mt-4"><div class="card-body">
+            <h2 class="h6 card-title">Calidad del modelo (evaluado con datos que no vio)</h2>
+            <p class="small mb-2">@m.Algoritmo · @m.RegistrosEntrenamiento registros de entrenamiento y @m.RegistrosPrueba de prueba (80/20).</p>
+            <div class="row text-center g-2">
+                <div class="col-4"><div class="metrica">@((m.Exactitud * 100).ToString("F0"))%</div><div class="metrica-etiqueta">Exactitud</div></div>
+                <div class="col-4"><div class="metrica">@((m.Precision * 100).ToString("F0"))%</div><div class="metrica-etiqueta">Precisión</div></div>
+                <div class="col-4"><div class="metrica">@((m.Sensibilidad * 100).ToString("F0"))%</div><div class="metrica-etiqueta">Sensibilidad</div></div>
+            </div>
+            <p class="small mt-3 mb-2">
+                Línea base (predecir siempre la clase más común): <strong>@((m.LineaBase * 100).ToString("F0"))%</strong>.
+                El modelo la supera por <strong>@(((m.Exactitud - m.LineaBase) * 100).ToString("F0")) puntos</strong>. F1 = @m.F1.ToString("F2").
+            </p>
+            <table class="table table-sm small mb-2">
+                <tr><th></th><th>Predijo rápida</th><th>Predijo prolongada</th></tr>
+                <tr><th>Real: rápida</th><td>@m.Matriz.VerdaderosPositivos</td><td>@m.Matriz.FalsosNegativos</td></tr>
+                <tr><th>Real: prolongada</th><td>@m.Matriz.FalsosPositivos</td><td>@m.Matriz.VerdaderosNegativos</td></tr>
+            </table>
+            <details class="small">
+                <summary>Pesos aprendidos por variable</summary>
+                <ul class="mb-0">
+                    @foreach (var peso in m.Pesos.OrderByDescending(x => Math.Abs(x.Peso)))
+                    {
+                        <li>@peso.Variable: @peso.Peso.ToString("F3")</li>
+                    }
+                </ul>
+                <p class="mb-0 mt-1">Un peso negativo reduce la probabilidad de adopción rápida (por ejemplo, la edad).</p>
+            </details>
+        </div></div>
+    </div>
+
+    <div class="col-lg-7">
+        <div id="resultado">
+            <div class="alert alert-light border">Captura los datos o elige una mascota del catálogo y presiona <strong>Predecir</strong>.</div>
+        </div>
+        <div id="intercambio"></div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const el = id => document.getElementById(id);
+        const selMascota = el('mascota');
+
+        function cargarMascota() {
+            const op = selMascota.selectedOptions[0];
+            if (!op || !op.value) return;
+            el('nombre').value = op.dataset.nombre;
+            el('tipo').value = op.dataset.tipo;
+            el('edad').value = op.dataset.edad;
+            el('cuota').value = op.dataset.cuota;
+        }
+        selMascota.value = '@(Model.PetId?.ToString() ?? "")';
+        selMascota.addEventListener('change', cargarMascota);
+        cargarMascota();
+
+        const numero = v => v === '' ? null : Number(v);
+
+        async function predecir(cuerpo) {
+            el('resultado').innerHTML = '<div class="alert alert-info">Calculando…</div>';
+            const r = await llamarApi('/api/prediccion', cuerpo);
+            mostrarIntercambio(el('intercambio'), r);
+            if (!r.ok) { mostrarError(el('resultado'), r); return; }
+            pintarResultado(r.datos, cuerpo.petId);
+        }
+
+        el('formPrediccion').addEventListener('submit', e => {
+            e.preventDefault();
+            predecir({
+                petId: selMascota.value ? Number(selMascota.value) : null,
+                nombre: el('nombre').value || null,
+                tipo: el('tipo').value,
+                tamano: el('tamano').value,
+                edad: numero(el('edad').value),
+                cuota: numero(el('cuota').value),
+                esterilizado: el('esterilizado').checked,
+                necesidadesEspeciales: el('especiales').checked
+            });
+        });
+
+        // Ejemplo de entrada inválida para demostrar la validación del servidor
+        el('btnInvalida').addEventListener('click', () =>
+            predecir({ nombre: 'Prueba', tipo: 'Pez', tamano: 'Gigante', edad: 50, cuota: -5, esterilizado: true, necesidadesEspeciales: false }));
+
+        function pintarResultado(d, petId) {
+            const color = d.adopcionRapida ? '#81b29a' : '#e07a5f';
+            const pct = Math.round(d.probabilidad * 100);
+            const filasSimilares = d.casosSimilares.map(c => `
+                <tr><td>#${c.id}</td><td>${escapar(c.tipo)}</td><td>${c.edad}</td><td>${escapar(c.tamano)}</td>
+                <td>${c.necesidadesEspeciales ? 'Sí' : 'No'}</td><td>${c.diasEnRefugio}</td>
+                <td>${c.adoptado30Dias ? '<span class="badge bg-success">≤ 30 días</span>' : '<span class="badge bg-secondary">&gt; 30 días</span>'}</td></tr>`).join('');
+            const factores = d.factores.map(f =>
+                `<li><strong>${escapar(f.variable)}</strong> = ${escapar(f.valor)} → ${escapar(f.efecto).toLowerCase()} (${f.contribucion > 0 ? '+' : ''}${f.contribucion.toFixed(2)})</li>`).join('');
+            const enlacePublicacion = (!d.adopcionRapida && petId)
+                ? `<a class="btn btn-sm btn-primary mt-2" href="/Publicaciones?petId=${petId}">Generar publicación con IA para impulsar su adopción</a>` : '';
+
+            el('resultado').innerHTML = `
+                <div class="card tarjeta"><div class="card-body">
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div>
+                            <div class="small text-muted">Predicción #${d.prediccionId} guardada en la base de datos</div>
+                            <h2 class="h4 mb-1">${escapar(d.nombre || 'Mascota nueva')}: ${escapar(d.clase)}</h2>
+                        </div>
+                        <span class="badge bg-light text-dark border">Confianza ${escapar(d.confianza)}</span>
+                    </div>
+                    <div class="mt-2 small">Probabilidad de adopción en 30 días o menos: <strong>${pct} %</strong></div>
+                    <div class="barra-prob mt-1"><div style="width:${pct}%;background:${color}"></div></div>
+
+                    <h3 class="h6 mt-4">¿Por qué? Variables con más peso en esta predicción</h3>
+                    <ul class="small">${factores}</ul>
+
+                    <h3 class="h6 mt-3">Comprobación con los ${d.casosSimilares.length} casos históricos más parecidos</h3>
+                    <p class="small mb-1">
+                        En el <strong>${d.coincidenciaConSimilares} %</strong> de los casos similares el resultado real coincide con la predicción;
+                        en promedio pasaron <strong>${d.diasPromedioSimilares} días</strong> en el refugio.
+                    </p>
+                    <div class="table-responsive"><table class="table table-sm small">
+                        <tr><th>Registro</th><th>Tipo</th><th>Edad</th><th>Talla</th><th>Nec. esp.</th><th>Días</th><th>Resultado real</th></tr>
+                        ${filasSimilares}
+                    </table></div>
+
+                    <div class="alert ${d.adopcionRapida ? 'alert-success' : 'alert-warning'} mb-0">
+                        <strong>Utilidad para el refugio:</strong> ${escapar(d.recomendacion)}
+                        <div>${enlacePublicacion}</div>
+                    </div>
+                </div></div>`;
+        }
+    </script>
+}

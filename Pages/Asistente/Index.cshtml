@@ -1,0 +1,141 @@
+@page
+@model RefugioMascotas.Web.Pages.Asistente.IndexModel
+@{ ViewData["Title"] = "Asistente documental"; }
+
+<h1>@ViewData["Title"]</h1>
+<p class="text-muted">
+    Responde dudas de adoptantes y voluntarios usando los documentos del refugio como fuente de conocimiento.
+    La aplicación recupera los pasajes más relevantes, el modelo redacta la respuesta citándolos y se muestra el pasaje que la sustenta.
+</p>
+
+<div class="row g-4">
+    <div class="col-lg-8">
+        <div class="card tarjeta"><div class="card-body">
+            <form id="formPregunta" novalidate>
+                <label for="pregunta" class="form-label fw-semibold">Pregunta</label>
+                <textarea id="pregunta" class="form-control mb-2" rows="2" placeholder="Ej. ¿Qué incluye la cuota de adopción?"></textarea>
+                <div class="d-flex flex-wrap gap-1 mb-3">
+                    @foreach (var e in Model.Ejemplos)
+                    {
+                        <button type="button" class="btn btn-sm btn-outline-secondary chip-ejemplo" data-ejemplo="@e">@e</button>
+                    }
+                </div>
+                <div class="row g-2 align-items-end">
+                    <div class="col-sm-7">
+                        <label for="modelo" class="form-label small mb-1">Modelo que redacta la respuesta</label>
+                        <select id="modelo" class="form-select">
+                            <option value="local" selected>Local: Ollama · @Model.ModeloLocal</option>
+                            <option value="enlinea">En línea: @Model.ModeloEnLinea</option>
+                        </select>
+                    </div>
+                    <div class="col-sm-5 d-flex gap-2">
+                        <button type="submit" id="btnPreguntar" class="btn btn-primary flex-grow-1">Preguntar</button>
+                        <button type="button" id="btnInvalida" class="btn btn-outline-secondary" title="Envía una pregunta vacía">Entrada inválida</button>
+                    </div>
+                </div>
+            </form>
+        </div></div>
+
+        <div id="resultado" class="mt-4"></div>
+        <div id="intercambio"></div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="card tarjeta"><div class="card-body">
+            <h2 class="h6 card-title">Documentos indexados</h2>
+            <ul class="list-unstyled small mb-2">
+                @foreach (var d in Model.Documentos)
+                {
+                    <li class="mb-1">
+                        📄 <a asp-page="/Documentos/Index" asp-route-doc="@d.Archivo">@d.Titulo</a><br />
+                        <span class="text-muted">@d.Archivo · @d.Fragmentos fragmentos</span>
+                    </li>
+                }
+            </ul>
+            <a asp-page="/Documentos/Index" class="small">Ver o agregar documentos</a>
+        </div></div>
+
+        <div class="card tarjeta mt-3"><div class="card-body small">
+            <h2 class="h6 card-title">Cómo funciona</h2>
+            <ol class="mb-0 ps-3">
+                <li>La interfaz envía la pregunta a <code>POST /api/documentos/preguntar</code>.</li>
+                <li>El backend valida la entrada y busca los 3 fragmentos más relevantes (BM25).</li>
+                <li>Envía la pregunta y los fragmentos F1–F3 al modelo (Qwen en Ollama por defecto).</li>
+                <li>El modelo responde citando [F1], [F2]…; el backend marca los pasajes citados y guarda la consulta en SQLite.</li>
+            </ol>
+        </div></div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const el = id => document.getElementById(id);
+
+        document.querySelectorAll('[data-ejemplo]').forEach(b =>
+            b.addEventListener('click', () => { el('pregunta').value = b.dataset.ejemplo; el('pregunta').focus(); }));
+
+        async function preguntar(cuerpo) {
+            el('btnPreguntar').disabled = true;
+            el('resultado').innerHTML = `<div class="alert alert-info">Buscando en los documentos y consultando al modelo… (la primera consulta a Ollama puede tardar)</div>`;
+            const r = await llamarApi('/api/documentos/preguntar', cuerpo);
+            el('btnPreguntar').disabled = false;
+            mostrarIntercambio(el('intercambio'), r);
+
+            if (r.ok) { pintarRespuesta(r.datos); return; }
+
+            mostrarError(el('resultado'), r);
+            // 503: el modelo no respondió, pero el backend devuelve los pasajes recuperados
+            if (r.datos && r.datos.fuentes && r.datos.fuentes.length) {
+                el('resultado').insertAdjacentHTML('beforeend',
+                    '<h3 class="h6">Pasajes recuperados de los documentos (sin respuesta del modelo)</h3>' + pintarFuentes(r.datos.fuentes));
+            }
+        }
+
+        el('formPregunta').addEventListener('submit', e => {
+            e.preventDefault();
+            preguntar({ pregunta: el('pregunta').value, modelo: el('modelo').value });
+        });
+
+        el('btnInvalida').addEventListener('click', () => preguntar({ pregunta: '', modelo: 'otro' }));
+
+        function resaltarCitas(texto) {
+            return escapar(texto).replace(/\[F(\d+)\]/g, '<span class="cita">F$1</span>');
+        }
+
+        function pintarFuentes(fuentes) {
+            return fuentes.map(f => {
+                let texto = escapar(f.texto);
+                if (f.oracionClave) texto = texto.replace(escapar(f.oracionClave), `<mark>${escapar(f.oracionClave)}</mark>`);
+                return `
+                <div class="fuente ${f.citado ? 'citada' : ''} mb-2">
+                    <div class="d-flex justify-content-between flex-wrap gap-1">
+                        <div><span class="cita">${f.etiqueta}</span>
+                            <strong>${escapar(f.tituloDocumento)}</strong> — ${escapar(f.subseccion)}</div>
+                        <div class="small">
+                            ${f.citado ? '<span class="badge bg-success">Citado por el modelo</span>' : '<span class="badge bg-light text-dark border">Recuperado</span>'}
+                            <span class="text-muted">relevancia ${f.puntaje.toFixed(2)}</span>
+                        </div>
+                    </div>
+                    <div class="small text-muted mb-1">${escapar(f.documento)} · líneas ${escapar(f.lineas)}</div>
+                    <div>${texto}</div>
+                    <a class="small" href="/Documentos?doc=${encodeURIComponent(f.documento)}#frag-${f.fragmentoId}" target="_blank">Verificar en el documento ↗</a>
+                </div>`;
+            }).join('');
+        }
+
+        function pintarRespuesta(d) {
+            const citadas = d.fuentes.filter(f => f.citado);
+            const respaldo = citadas.length
+                ? `El pasaje que sustenta la respuesta está resaltado en ${citadas.map(f => f.etiqueta).join(', ')}.`
+                : (d.encontrado && d.fuentes.length ? 'El modelo no citó etiquetas; el pasaje más relevante es F1.' : 'Sin pasajes que respalden una respuesta.');
+
+            el('resultado').innerHTML = `
+                <div class="card tarjeta"><div class="card-body">
+                    <div class="small text-muted mb-1">Consulta #${d.consultaId} guardada · ${escapar(d.modelo)} · ${d.duracionMs} ms</div>
+                    <div class="respuesta-ia mb-2">${resaltarCitas(d.respuesta)}</div>
+                    <div class="small mb-3">${respaldo}</div>
+                    ${d.fuentes.length ? '<h3 class="h6">Fuentes</h3>' + pintarFuentes(d.fuentes) : ''}
+                </div></div>`;
+        }
+    </script>
+}

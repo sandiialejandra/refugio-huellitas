@@ -1,0 +1,428 @@
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.csproj.AssemblyReference.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.AssemblyInfoInputs.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.AssemblyInfo.cs
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.csproj.CoreCompileInputs.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.MvcApplicationPartsAssemblyInfo.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.RazorAssemblyInfo.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.RazorAssemblyInfo.cs
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/appsettings.Development.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/appsettings.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/RefugioMascotas.Web.staticwebassets.runtime.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/RefugioMascotas.Web.staticwebassets.endpoints.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/RefugioMascotas.Web
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/RefugioMascotas.Web.deps.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/RefugioMascotas.Web.runtimeconfig.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/RefugioMascotas.Web.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/RefugioMascotas.Web.pdb
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Humanizer.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.Build.Framework.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.CodeAnalysis.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.Data.Sqlite.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Sqlite.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.Extensions.DependencyModel.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.VisualStudio.SolutionPersistence.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Mono.TextTemplating.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Newtonsoft.Json.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/SQLitePCLRaw.batteries_v2.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/SQLitePCLRaw.core.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/System.CodeDom.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/System.Composition.AttributedModel.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/System.Composition.Convention.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/System.Composition.Hosting.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/System.Composition.Runtime.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/System.Composition.TypedParts.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/browser-wasm/nativeassets/net9.0/e_sqlite3.a
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-arm/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-arm64/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-armel/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-mips64/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-musl-arm/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-musl-arm64/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-musl-riscv64/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-musl-s390x/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-musl-x64/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-ppc64le/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-riscv64/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-s390x/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-x64/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-x86/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/maccatalyst-arm64/native/libe_sqlite3.dylib
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/maccatalyst-x64/native/libe_sqlite3.dylib
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/osx-arm64/native/libe_sqlite3.dylib
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/osx-x64/native/libe_sqlite3.dylib
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/win-arm64/native/e_sqlite3.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/win-x64/native/e_sqlite3.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/win-x86/native/e_sqlite3.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/scopedcss/Pages/Shared/_Layout.cshtml.rz.scp.css
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/scopedcss/bundle/RefugioMascotas.Web.styles.css
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/scopedcss/projectbundle/RefugioMascotas.Web.bundle.scp.css
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/nol75fbcsf-{0}-lugek5hnai-lugek5hnai.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/7pe71yrrji-{0}-61n19gt1b8-61n19gt1b8.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/wlbnd96z0q-{0}-fr7q2aak1r-fr7q2aak1r.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/aivdhy6y6f-{0}-bqjiyaj88i-bqjiyaj88i.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/rgxvktm084-{0}-c2jlpeoesf-c2jlpeoesf.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/ytc6hetugk-{0}-erw9l3u2r3-erw9l3u2r3.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/ou9pc9y13a-{0}-aexeepp0ev-aexeepp0ev.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/a9l8oqccgw-{0}-d7shbmvgxk-d7shbmvgxk.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/oebd5gfpqm-{0}-ausgxo2sd3-ausgxo2sd3.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/qef3di97dg-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/8pdvjtlepd-{0}-cosvhxvwiu-cosvhxvwiu.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/e1e3e9fa7o-{0}-ub07r2b239-ub07r2b239.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/bft5jhog8h-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/e4gfbnl3tx-{0}-b7pk76d08c-b7pk76d08c.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/0rk9xjrr7w-{0}-fsbi9cje9m-fsbi9cje9m.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/mp4pggrit3-{0}-rzd6atqjts-rzd6atqjts.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/rpjb94xbrk-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/bx679pgcha-{0}-dxx9fxp4il-dxx9fxp4il.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/cfl7yqr3gh-{0}-jd9uben2k1-jd9uben2k1.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/1pfdcn3jth-{0}-khv3u5hwcm-khv3u5hwcm.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/z4pm952myc-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/h7749zcplj-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/ag2skxi542-{0}-c2oey78nd0-c2oey78nd0.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/tv2pmn2lmw-{0}-tdbxkamptv-tdbxkamptv.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/xvvceei2dj-{0}-j5mq2jizvt-j5mq2jizvt.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/b1luevgbj8-{0}-06098lyss8-06098lyss8.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/8h7tbtbtmi-{0}-nvvlpmu67g-nvvlpmu67g.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/j6nq7uq3jh-{0}-s35ty4nyc5-s35ty4nyc5.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/3or0zu4yc2-{0}-pj5nd1wqec-pj5nd1wqec.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/amqx0i03vf-{0}-46ein0sx1k-46ein0sx1k.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/1peau9ytga-{0}-v0zj4ognzu-v0zj4ognzu.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/hafbqp1sk9-{0}-37tfw0ft22-37tfw0ft22.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/gkhpltnxom-{0}-hrwsygsryq-hrwsygsryq.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/6wf7lxju7p-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/oyvl6jplf9-{0}-ft3s53vfgj-ft3s53vfgj.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/nzxa1j12su-{0}-6cfz1n2cew-6cfz1n2cew.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/v1hqekeal2-{0}-6pdc2jztkx-6pdc2jztkx.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/gt5lmayxny-{0}-493y06b0oq-493y06b0oq.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/iproqz4azf-{0}-iovd86k7lj-iovd86k7lj.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/xndmggwejv-{0}-vr1egmr9el-vr1egmr9el.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/tyzmhmzdzu-{0}-kbrnm935zg-kbrnm935zg.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/bxc2fhzpwc-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/yj601bvuac-{0}-y7v9cxd14o-y7v9cxd14o.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/c9itxf5wa3-{0}-notf2xhcfb-notf2xhcfb.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/ahlwdjfms2-{0}-h1s4sie4z3-h1s4sie4z3.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/gc22j9th8b-{0}-63fj8s7r0e-63fj8s7r0e.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/65vfv14ooq-{0}-0j3bgjxly4-0j3bgjxly4.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/bd6wxkdcx6-{0}-47otxtyo56-47otxtyo56.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/71nbu23pmf-{0}-4v8eqarkd7-4v8eqarkd7.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/rbviw9b4dw-{0}-l3n5xuwxn8-l3n5xuwxn8.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/nad1d8hj8j-{0}-ilo7uva0vt-ilo7uva0vt.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/na2olo5gd8-{0}-qlccset4i1-qlccset4i1.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/33r1xc3f6t-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/vahtnbquoo-{0}-ag7o75518u-ag7o75518u.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/jquvy1mkmq-{0}-xzw0cte36n-xzw0cte36n.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/bfxb3ofck2-{0}-0i3buxo5is-0i3buxo5is.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/v012ogl873-{0}-o1o13a6vjx-o1o13a6vjx.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/ikf6s51vve-{0}-ttgo8qnofa-ttgo8qnofa.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/gi1n9oqu2l-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/o9pczpxh2j-{0}-muycvpuwrr-muycvpuwrr.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/hffjen36yg-{0}-87fc7y1x7t-87fc7y1x7t.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/yoibryhbqy-{0}-jfsiqqwiad-jfsiqqwiad.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/staticwebassets.build.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/staticwebassets.development.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/swae.build.ex.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioM.FB9EE660.Up2Date
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/refint/RefugioMascotas.Web.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.pdb
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.genruntimeconfig.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/ref/RefugioMascotas.Web.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/scopedcss/Pages/Index.cshtml.rz.scp.css
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/s7z220it1x-{0}-dx24wr3aqc-dx24wr3aqc.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/mk7l6m9acc-{0}-dx24wr3aqc-dx24wr3aqc.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/appsettings.Development.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/appsettings.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/RefugioMascotas.Web.staticwebassets.runtime.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/RefugioMascotas.Web.staticwebassets.endpoints.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/RefugioMascotas.Web
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/RefugioMascotas.Web.deps.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/RefugioMascotas.Web.runtimeconfig.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/RefugioMascotas.Web.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/RefugioMascotas.Web.pdb
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Humanizer.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.Build.Framework.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.CodeAnalysis.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.Data.Sqlite.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Sqlite.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.Extensions.DependencyModel.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Microsoft.VisualStudio.SolutionPersistence.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Mono.TextTemplating.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/Newtonsoft.Json.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/SQLitePCLRaw.batteries_v2.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/SQLitePCLRaw.core.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/System.CodeDom.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/System.Composition.AttributedModel.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/System.Composition.Convention.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/System.Composition.Hosting.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/System.Composition.Runtime.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/System.Composition.TypedParts.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/browser-wasm/nativeassets/net9.0/e_sqlite3.a
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-arm/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-arm64/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-armel/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-mips64/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-musl-arm/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-musl-arm64/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-musl-riscv64/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-musl-s390x/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-musl-x64/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-ppc64le/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-riscv64/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-s390x/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-x64/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/linux-x86/native/libe_sqlite3.so
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/maccatalyst-arm64/native/libe_sqlite3.dylib
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/maccatalyst-x64/native/libe_sqlite3.dylib
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/osx-arm64/native/libe_sqlite3.dylib
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/osx-x64/native/libe_sqlite3.dylib
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/win-arm64/native/e_sqlite3.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/win-x64/native/e_sqlite3.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/bin/Debug/net10.0/runtimes/win-x86/native/e_sqlite3.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.csproj.AssemblyReference.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.AssemblyInfoInputs.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.AssemblyInfo.cs
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.csproj.CoreCompileInputs.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.MvcApplicationPartsAssemblyInfo.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.RazorAssemblyInfo.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.RazorAssemblyInfo.cs
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/scopedcss/Pages/Index.cshtml.rz.scp.css
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/scopedcss/Pages/Shared/_Layout.cshtml.rz.scp.css
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/scopedcss/bundle/RefugioMascotas.Web.styles.css
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/scopedcss/projectbundle/RefugioMascotas.Web.bundle.scp.css
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/nol75fbcsf-{0}-xgtwih969i-xgtwih969i.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/7pe71yrrji-{0}-61n19gt1b8-61n19gt1b8.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/wlbnd96z0q-{0}-w814mg9j15-w814mg9j15.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/aivdhy6y6f-{0}-bqjiyaj88i-bqjiyaj88i.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/rgxvktm084-{0}-c2jlpeoesf-c2jlpeoesf.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/ytc6hetugk-{0}-erw9l3u2r3-erw9l3u2r3.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/ou9pc9y13a-{0}-aexeepp0ev-aexeepp0ev.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/a9l8oqccgw-{0}-d7shbmvgxk-d7shbmvgxk.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/oebd5gfpqm-{0}-ausgxo2sd3-ausgxo2sd3.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/qef3di97dg-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/8pdvjtlepd-{0}-cosvhxvwiu-cosvhxvwiu.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/e1e3e9fa7o-{0}-ub07r2b239-ub07r2b239.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/bft5jhog8h-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/e4gfbnl3tx-{0}-b7pk76d08c-b7pk76d08c.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/0rk9xjrr7w-{0}-fsbi9cje9m-fsbi9cje9m.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/mp4pggrit3-{0}-rzd6atqjts-rzd6atqjts.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/rpjb94xbrk-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/bx679pgcha-{0}-dxx9fxp4il-dxx9fxp4il.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/cfl7yqr3gh-{0}-jd9uben2k1-jd9uben2k1.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/1pfdcn3jth-{0}-khv3u5hwcm-khv3u5hwcm.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/z4pm952myc-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/h7749zcplj-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/ag2skxi542-{0}-c2oey78nd0-c2oey78nd0.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/tv2pmn2lmw-{0}-tdbxkamptv-tdbxkamptv.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/xvvceei2dj-{0}-j5mq2jizvt-j5mq2jizvt.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/b1luevgbj8-{0}-06098lyss8-06098lyss8.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/8h7tbtbtmi-{0}-nvvlpmu67g-nvvlpmu67g.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/j6nq7uq3jh-{0}-s35ty4nyc5-s35ty4nyc5.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/3or0zu4yc2-{0}-pj5nd1wqec-pj5nd1wqec.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/amqx0i03vf-{0}-46ein0sx1k-46ein0sx1k.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/1peau9ytga-{0}-v0zj4ognzu-v0zj4ognzu.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/hafbqp1sk9-{0}-37tfw0ft22-37tfw0ft22.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/gkhpltnxom-{0}-hrwsygsryq-hrwsygsryq.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/6wf7lxju7p-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/oyvl6jplf9-{0}-ft3s53vfgj-ft3s53vfgj.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/nzxa1j12su-{0}-6cfz1n2cew-6cfz1n2cew.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/v1hqekeal2-{0}-6pdc2jztkx-6pdc2jztkx.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/gt5lmayxny-{0}-493y06b0oq-493y06b0oq.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/iproqz4azf-{0}-iovd86k7lj-iovd86k7lj.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/xndmggwejv-{0}-vr1egmr9el-vr1egmr9el.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/tyzmhmzdzu-{0}-kbrnm935zg-kbrnm935zg.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/bxc2fhzpwc-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/yj601bvuac-{0}-y7v9cxd14o-y7v9cxd14o.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/c9itxf5wa3-{0}-notf2xhcfb-notf2xhcfb.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/ahlwdjfms2-{0}-h1s4sie4z3-h1s4sie4z3.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/gc22j9th8b-{0}-63fj8s7r0e-63fj8s7r0e.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/65vfv14ooq-{0}-0j3bgjxly4-0j3bgjxly4.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/bd6wxkdcx6-{0}-47otxtyo56-47otxtyo56.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/71nbu23pmf-{0}-4v8eqarkd7-4v8eqarkd7.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/rbviw9b4dw-{0}-l3n5xuwxn8-l3n5xuwxn8.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/nad1d8hj8j-{0}-ilo7uva0vt-ilo7uva0vt.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/na2olo5gd8-{0}-qlccset4i1-qlccset4i1.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/33r1xc3f6t-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/vahtnbquoo-{0}-ag7o75518u-ag7o75518u.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/jquvy1mkmq-{0}-xzw0cte36n-xzw0cte36n.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/bfxb3ofck2-{0}-0i3buxo5is-0i3buxo5is.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/v012ogl873-{0}-o1o13a6vjx-o1o13a6vjx.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/ikf6s51vve-{0}-ttgo8qnofa-ttgo8qnofa.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/gi1n9oqu2l-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/o9pczpxh2j-{0}-muycvpuwrr-muycvpuwrr.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/hffjen36yg-{0}-87fc7y1x7t-87fc7y1x7t.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/yoibryhbqy-{0}-jfsiqqwiad-jfsiqqwiad.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/s7z220it1x-{0}-dx24wr3aqc-dx24wr3aqc.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/compressed/mk7l6m9acc-{0}-dx24wr3aqc-dx24wr3aqc.gz
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/staticwebassets.build.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/staticwebassets.development.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/swae.build.ex.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioM.FB9EE660.Up2Date
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/refint/RefugioMascotas.Web.dll
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.pdb
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/RefugioMascotas.Web.genruntimeconfig.cache
+/Users/sandraalejandragarciacandelas/Documents/Maestría/Cuarto Cuatrimestre/Multiplataforma/Copia de Proyecto/RefugioMascotas.Web/obj/Debug/net10.0/ref/RefugioMascotas.Web.dll

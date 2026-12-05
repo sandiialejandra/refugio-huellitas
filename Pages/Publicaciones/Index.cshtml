@@ -1,0 +1,106 @@
+@page
+@model RefugioMascotas.Web.Pages.Publicaciones.IndexModel
+@{ ViewData["Title"] = "Publicaciones de adopción con IA"; }
+
+<h1>@ViewData["Title"]</h1>
+<p class="text-muted">
+    El servicio de IA en línea redacta la publicación para redes sociales a partir de la ficha de la mascota.
+    El texto se revisa automáticamente (longitud y nombre), se guarda en la base de datos y queda listo para copiar y publicar.
+</p>
+
+<div class="row g-4">
+    <div class="col-lg-5">
+        <div class="card tarjeta"><div class="card-body">
+            <form id="formPublicacion" novalidate>
+                <label for="mascota" class="form-label small mb-1">Mascota</label>
+                <select id="mascota" class="form-select mb-2">
+                    <option value="">Selecciona…</option>
+                    @foreach (var p in Model.Mascotas)
+                    {
+                        <option value="@p.Id">@p.Name (@p.Type, @p.Breed, @p.Age años)</option>
+                    }
+                </select>
+                <label for="tono" class="form-label small mb-1">Tono</label>
+                <select id="tono" class="form-select mb-2">
+                    <option>Tierno</option>
+                    <option>Divertido</option>
+                    <option>Formal</option>
+                </select>
+                <label for="modelo" class="form-label small mb-1">Modelo</label>
+                <select id="modelo" class="form-select mb-3">
+                    <option value="enlinea" selected>En línea: @Model.ModeloEnLinea</option>
+                    <option value="local">Local: Ollama · @Model.ModeloLocal</option>
+                </select>
+                <button type="submit" id="btnGenerar" class="btn btn-primary">Generar publicación</button>
+                <button type="button" id="btnInvalida" class="btn btn-outline-secondary">Probar entrada inválida</button>
+            </form>
+        </div></div>
+
+        @if (Model.Anteriores.Count > 0)
+        {
+            <div class="card tarjeta mt-4"><div class="card-body">
+                <h2 class="h6 card-title">Publicaciones guardadas recientemente</h2>
+                @foreach (var c in Model.Anteriores)
+                {
+                    <div class="border-bottom pb-2 mb-2 small">
+                        <div class="text-muted">#@c.Id · @c.Fecha.ToString("dd/MM/yyyy HH:mm") · @c.Entrada</div>
+                        <div style="white-space: pre-wrap">@c.Respuesta</div>
+                    </div>
+                }
+                <a asp-page="/Historial/Index" asp-route-tipo="Publicación" class="small">Ver todo el historial</a>
+            </div></div>
+        }
+    </div>
+
+    <div class="col-lg-7">
+        <div id="resultado">
+            <div class="alert alert-light border">Elige una mascota y presiona <strong>Generar publicación</strong>.</div>
+        </div>
+        <div id="intercambio"></div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const el = id => document.getElementById(id);
+        el('mascota').value = '@(Model.PetId?.ToString() ?? "")';
+
+        async function generar(cuerpo) {
+            el('btnGenerar').disabled = true;
+            el('resultado').innerHTML = '<div class="alert alert-info">Consultando al servicio de IA…</div>';
+            const r = await llamarApi('/api/publicaciones', cuerpo);
+            el('btnGenerar').disabled = false;
+            mostrarIntercambio(el('intercambio'), r);
+            if (!r.ok) { mostrarError(el('resultado'), r); return; }
+            pintar(r.datos);
+        }
+
+        el('formPublicacion').addEventListener('submit', e => {
+            e.preventDefault();
+            generar({ petId: Number(el('mascota').value) || 0, tono: el('tono').value, modelo: el('modelo').value });
+        });
+
+        el('btnInvalida').addEventListener('click', () => generar({ petId: 0, tono: 'Enojado', modelo: 'enlinea' }));
+
+        const check = (ok, texto) => `<li>${ok ? '✅' : '⚠️'} ${texto}</li>`;
+
+        function pintar(d) {
+            el('resultado').innerHTML = `
+                <div class="card tarjeta"><div class="card-body">
+                    <div class="small text-muted mb-1">Publicación #${d.consultaId} guardada · ${escapar(d.modelo)} · ${d.duracionMs} ms</div>
+                    <h2 class="h5">Publicación para ${escapar(d.mascota)}</h2>
+                    <div id="textoPublicacion" class="respuesta-ia mb-3">${escapar(d.texto)}</div>
+                    <h3 class="h6">Revisión automática del texto generado</h3>
+                    <ul class="list-unstyled small">
+                        ${check(d.mencionaNombre, 'Menciona el nombre de la mascota')}
+                        ${check(d.longitudAdecuada, `Longitud adecuada para redes sociales (${d.palabras} palabras; se esperan de 40 a 130)`)}
+                    </ul>
+                    <button type="button" id="btnCopiar" class="btn btn-sm btn-outline-primary">Copiar texto</button>
+                </div></div>`;
+            el('btnCopiar').addEventListener('click', async () => {
+                await navigator.clipboard.writeText(d.texto);
+                el('btnCopiar').textContent = 'Copiado ✓';
+            });
+        }
+    </script>
+}

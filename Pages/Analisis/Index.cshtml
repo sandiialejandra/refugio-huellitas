@@ -1,0 +1,95 @@
+@page
+@model RefugioMascotas.Web.Pages.Analisis.IndexModel
+@{ ViewData["Title"] = "Análisis del historial de adopciones"; }
+
+<h1>@ViewData["Title"]</h1>
+<p class="text-muted">
+    Fuente: <code>Datos/historial_adopciones.csv</code> (@Model.Resumen.TotalRegistros registros de 2025 a 2026, datos simulados para fines académicos).
+    También disponible como JSON en <a href="/api/analisis" target="_blank">/api/analisis</a>.
+</p>
+
+<div class="row g-3 mb-4">
+    <div class="col-6 col-md-3"><div class="card tarjeta text-center"><div class="card-body">
+        <div class="metrica">@Model.Resumen.TotalRegistros</div><div class="metrica-etiqueta">mascotas adoptadas</div>
+    </div></div></div>
+    <div class="col-6 col-md-3"><div class="card tarjeta text-center"><div class="card-body">
+        <div class="metrica">@Model.Resumen.PromedioDias.ToString("F0")</div><div class="metrica-etiqueta">días promedio en el refugio</div>
+    </div></div></div>
+    <div class="col-6 col-md-3"><div class="card tarjeta text-center"><div class="card-body">
+        <div class="metrica">@Model.Resumen.MedianaDias.ToString("F0")</div><div class="metrica-etiqueta">días (mediana)</div>
+    </div></div></div>
+    <div class="col-6 col-md-3"><div class="card tarjeta text-center"><div class="card-body">
+        <div class="metrica">@Model.Resumen.PorcentajeAdoptado30.ToString("F0") %</div><div class="metrica-etiqueta">adoptadas en 30 días o menos</div>
+    </div></div></div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-6">
+        <div class="card tarjeta h-100"><div class="card-body">
+            <h2 class="h6 card-title">1. Días promedio en el refugio por grupo de edad</h2>
+            <canvas id="graficaEdad" height="230"></canvas>
+            <p class="small text-muted mt-2 mb-0">Cada barra es el promedio de días entre el ingreso y la adopción.</p>
+        </div></div>
+    </div>
+    <div class="col-lg-6">
+        <div class="card tarjeta h-100"><div class="card-body">
+            <h2 class="h6 card-title">2. Porcentaje adoptado en 30 días o menos por talla</h2>
+            <canvas id="graficaTalla" height="230"></canvas>
+            <p class="small text-muted mt-2 mb-0">Una barra más alta significa que esa talla se adopta más rápido.</p>
+        </div></div>
+    </div>
+    <div class="col-12">
+        <div class="card tarjeta"><div class="card-body">
+            <h2 class="h6 card-title">3. Ingresos y adopciones por mes</h2>
+            <canvas id="graficaMes" height="110"></canvas>
+            <p class="small text-muted mt-2 mb-0">Cuando la línea de ingresos queda por encima de la de adopciones, la ocupación del refugio aumenta.</p>
+        </div></div>
+    </div>
+</div>
+
+<div class="card tarjeta mt-4"><div class="card-body">
+    <h2 class="h5 card-title">¿Qué patrón muestran las gráficas?</h2>
+    <ul>
+        @foreach (var h in Model.Resumen.Hallazgos)
+        {
+            <li class="mb-1">@h</li>
+        }
+    </ul>
+    <p class="mb-0"><strong>Qué significa para el problema:</strong> @Model.Resumen.Implicacion</p>
+    <a asp-page="/Prediccion/Index" class="btn btn-sm btn-outline-secondary mt-3">Ir al modelo de predicción</a>
+</div></div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js/dist/chart.umd.min.js"></script>
+    <script>
+        const datos = aCamel(@Json.Serialize(Model.Resumen));
+        const colores = ['#e07a5f', '#3d405b', '#81b29a'];
+
+        new Chart(document.getElementById('graficaEdad'), {
+            type: 'bar',
+            data: {
+                labels: datos.diasPorEdad.etiquetas,
+                datasets: datos.diasPorEdad.series.map((s, i) => ({ label: s.nombre, data: s.valores, backgroundColor: colores[i] }))
+            },
+            options: { scales: { y: { beginAtZero: true, title: { display: true, text: 'Días en el refugio' } } } }
+        });
+
+        new Chart(document.getElementById('graficaTalla'), {
+            type: 'bar',
+            data: {
+                labels: datos.rapidezPorTalla.etiquetas,
+                datasets: [{ label: datos.rapidezPorTalla.series[0].nombre, data: datos.rapidezPorTalla.series[0].valores, backgroundColor: colores[2] }]
+            },
+            options: { scales: { y: { beginAtZero: true, max: 100, title: { display: true, text: '%' } } }, plugins: { legend: { display: false } } }
+        });
+
+        new Chart(document.getElementById('graficaMes'), {
+            type: 'line',
+            data: {
+                labels: datos.ingresosVsAdopciones.etiquetas,
+                datasets: datos.ingresosVsAdopciones.series.map((s, i) => ({ label: s.nombre, data: s.valores, borderColor: colores[i], backgroundColor: colores[i], tension: 0.3 }))
+            },
+            options: { scales: { y: { beginAtZero: true, title: { display: true, text: 'Mascotas' } } } }
+        });
+    </script>
+}

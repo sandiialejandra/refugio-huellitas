@@ -1,0 +1,95 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Inicio";
+}
+
+<section class="hero text-center">
+    <div class="hero-paws" aria-hidden="true">🐾</div>
+    <h1 class="display-5 fw-bold">Cada huellita merece un hogar</h1>
+    <p class="lead mx-auto">
+        En nuestro refugio cuidamos con cariño a perritos y gatitos rescatados,
+        mientras esperan a esa familia que les cambie la vida… y a quien ellos
+        se la cambiarán también.
+    </p>
+    <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+        <a asp-page="/Mascotas/Index" class="btn btn-hero btn-lg">Conoce a nuestras mascotas</a>
+        <a asp-page="/Adopciones/Index" class="btn btn-outline-hero btn-lg">Ver adopciones</a>
+    </div>
+</section>
+
+<section class="row g-4 mt-2">
+    <div class="col-md-4">
+        <div class="card info-card h-100 text-center">
+            <div class="card-body">
+                <div class="info-icon" aria-hidden="true">🏡</div>
+                <h2 class="h5 fw-semibold">Adopta</h2>
+                <p class="mb-0">Dale una segunda oportunidad a un compañero leal. Adoptar es un acto de amor que se devuelve multiplicado.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card info-card h-100 text-center">
+            <div class="card-body">
+                <div class="info-icon" aria-hidden="true">🩺</div>
+                <h2 class="h5 fw-semibold">Cuidamos</h2>
+                <p class="mb-0">Todos nuestros peludos reciben atención veterinaria, alimento y muchos apapachos mientras encuentran familia.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card info-card h-100 text-center">
+            <div class="card-body">
+                <div class="info-icon" aria-hidden="true">💛</div>
+                <h2 class="h5 fw-semibold">Acompañamos</h2>
+                <p class="mb-0">Te orientamos antes y después de la adopción para que la llegada a casa sea feliz para todos.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="mt-5">
+    <h2 class="h4 fw-semibold text-center mb-3">Herramientas inteligentes del refugio</h2>
+    <div class="row g-3">
+        <div class="col-md-6 col-lg-3">
+            <a asp-page="/Analisis/Index" class="text-decoration-none">
+                <div class="card info-card h-100 text-center"><div class="card-body">
+                    <div class="info-icon" aria-hidden="true">📊</div>
+                    <h3 class="h6 fw-semibold">Análisis de datos</h3>
+                    <p class="small mb-0">Gráficas del historial de adopciones y qué patrón muestran.</p>
+                </div></div>
+            </a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <a asp-page="/Prediccion/Index" class="text-decoration-none">
+                <div class="card info-card h-100 text-center"><div class="card-body">
+                    <div class="info-icon" aria-hidden="true">🤖</div>
+                    <h3 class="h6 fw-semibold">Predicción de adopción</h3>
+                    <p class="small mb-0">Modelo de aprendizaje automático que estima si una mascota se adoptará en 30 días.</p>
+                </div></div>
+            </a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <a asp-page="/Asistente/Index" class="text-decoration-none">
+                <div class="card info-card h-100 text-center"><div class="card-body">
+                    <div class="info-icon" aria-hidden="true">📖</div>
+                    <h3 class="h6 fw-semibold">Asistente documental</h3>
+                    <p class="small mb-0">Responde dudas con el manual del refugio (Qwen local) y señala el pasaje que lo respalda.</p>
+                </div></div>
+            </a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <a asp-page="/Publicaciones/Index" class="text-decoration-none">
+                <div class="card info-card h-100 text-center"><div class="card-body">
+                    <div class="info-icon" aria-hidden="true">✍️</div>
+                    <h3 class="h6 fw-semibold">Publicaciones con IA</h3>
+                    <p class="small mb-0">Redacta la publicación de adopción de una mascota con un servicio de IA en línea.</p>
+                </div></div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<blockquote class="quote text-center mt-5 mb-4">
+    “Adoptar no cambiará el mundo, pero sí cambiará el mundo de ese animalito.”
+</blockquote>

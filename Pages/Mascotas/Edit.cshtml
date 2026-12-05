@@ -1,0 +1,54 @@
+@page "{id:int}"
+@model RefugioMascotas.Web.Pages.Mascotas.EditModel
+@{ ViewData["Title"] = "Editar mascota"; }
+
+<h1>@ViewData["Title"]</h1>
+
+<form method="post">
+    <div class="mb-3">
+        <label asp-for="Input.Name" class="form-label"></label>
+        <input asp-for="Input.Name" class="form-control" />
+        <span asp-validation-for="Input.Name" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Input.Breed" class="form-label"></label>
+        <input asp-for="Input.Breed" class="form-control" />
+        <span asp-validation-for="Input.Breed" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Input.Age" class="form-label"></label>
+        <input asp-for="Input.Age" class="form-control" />
+        <span asp-validation-for="Input.Age" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Input.Type" class="form-label"></label>
+        <select asp-for="Input.Type" class="form-select">
+            <option value="">Selecciona...</option>
+            <option>Perro</option>
+            <option>Gato</option>
+        </select>
+        <span asp-validation-for="Input.Type" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Input.Description" class="form-label"></label>
+        <input asp-for="Input.Description" class="form-control" />
+        <span asp-validation-for="Input.Description" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Input.CuotaAdopcion" class="form-label"></label>
+        <input asp-for="Input.CuotaAdopcion" class="form-control" />
+        <span asp-validation-for="Input.CuotaAdopcion" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Input.CostoAtencion" class="form-label"></label>
+        <input asp-for="Input.CostoAtencion" class="form-control" />
+        <span asp-validation-for="Input.CostoAtencion" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Guardar</button>
+    <a asp-page="Index" class="btn btn-link">Cancelar</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+} 

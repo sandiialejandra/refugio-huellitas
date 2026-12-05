@@ -1,0 +1,66 @@
+@page
+@model RefugioMascotas.Web.Pages.Documentos.IndexModel
+@{ ViewData["Title"] = "Documentos del refugio"; }
+
+<h1>@ViewData["Title"]</h1>
+<p class="text-muted">
+    Fuente de conocimiento del asistente. Cada documento se divide en fragmentos (uno por sección) que se pueden citar.
+    Usa esta vista para verificar la respuesta del asistente contra el texto original.
+</p>
+
+@if (!string.IsNullOrEmpty(Model.Mensaje))
+{
+    <div class="alert alert-success">@Model.Mensaje</div>
+}
+
+<div class="row g-4">
+    <div class="col-lg-4">
+        <div class="card tarjeta"><div class="card-body">
+            <h2 class="h6 card-title">Documentos</h2>
+            <div class="list-group mb-3">
+                @foreach (var d in Model.Documentos)
+                {
+                    <a asp-route-doc="@d.Archivo" class="list-group-item list-group-item-action @(d.Archivo == Model.Doc ? "active" : "")">
+                        <div class="fw-semibold">@d.Titulo</div>
+                        <div class="small">@d.Archivo · @d.Fragmentos fragmentos · @((d.Bytes / 1024.0).ToString("F1")) KB</div>
+                    </a>
+                }
+            </div>
+
+            <h2 class="h6 card-title">Agregar documento</h2>
+            <form method="post" asp-page-handler="Subir" enctype="multipart/form-data">
+                <input asp-for="Archivo" type="file" class="form-control form-control-sm mb-1" accept=".md,.txt" />
+                <span asp-validation-for="Archivo" class="text-danger small d-block mb-2"></span>
+                <div class="small text-muted mb-2">Formatos .md o .txt (máx. 1 MB). Usa encabezados ## y ### para que las citas indiquen la sección.</div>
+                <button type="submit" class="btn btn-sm btn-primary">Subir e indexar</button>
+            </form>
+        </div></div>
+    </div>
+
+    <div class="col-lg-8">
+        @if (Model.Fragmentos.Count == 0)
+        {
+            <div class="alert alert-light border">No hay fragmentos para mostrar.</div>
+        }
+        else
+        {
+            <div class="card tarjeta"><div class="card-body">
+                <h2 class="h5 card-title">@Model.Fragmentos[0].TituloDocumento</h2>
+                <div class="small text-muted mb-3">@Model.Doc</div>
+                @{ string? seccionActual = null; }
+                @foreach (var f in Model.Fragmentos)
+                {
+                    if (f.Seccion != seccionActual && f.Seccion != f.Subseccion)
+                    {
+                        seccionActual = f.Seccion;
+                        <h3 class="h6 mt-3">@f.Seccion</h3>
+                    }
+                    <div id="frag-@f.Id" class="fragmento-doc">
+                        <div class="small fw-semibold">@f.Subseccion <span class="text-muted fw-normal">· fragmento @f.Id · líneas @f.Lineas</span></div>
+                        <div>@f.Texto</div>
+                    </div>
+                }
+            </div></div>
+        }
+    </div>
+</div>

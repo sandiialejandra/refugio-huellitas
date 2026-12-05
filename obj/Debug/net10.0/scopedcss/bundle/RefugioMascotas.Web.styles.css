@@ -1,0 +1,129 @@
+/* /Pages/Index.cshtml.rz.scp.css */
+/* Estilos solo para la página de inicio (CSS aislado de Razor Pages) */
+
+.hero[b-wrbg17sh4e] {
+    background: linear-gradient(135deg, #fff4e6 0%, #ffe8d6 50%, #fde2e4 100%);
+    border-radius: 1.5rem;
+    padding: 3.5rem 1.5rem;
+    margin-top: 1rem;
+    color: #5a3e2b;
+}
+
+.hero-paws[b-wrbg17sh4e] {
+    font-size: 3rem;
+    line-height: 1;
+    margin-bottom: 0.75rem;
+}
+
+.hero .lead[b-wrbg17sh4e] {
+    max-width: 640px;
+    color: #6b4f3a;
+}
+
+.btn-hero[b-wrbg17sh4e] {
+    background-color: #e07a5f;
+    border-color: #e07a5f;
+    color: #fff;
+    border-radius: 2rem;
+    padding-inline: 1.75rem;
+}
+
+.btn-hero:hover[b-wrbg17sh4e] {
+    background-color: #c9664c;
+    border-color: #c9664c;
+    color: #fff;
+}
+
+.btn-outline-hero[b-wrbg17sh4e] {
+    border: 2px solid #e07a5f;
+    color: #c9664c;
+    border-radius: 2rem;
+    padding-inline: 1.75rem;
+    background-color: transparent;
+}
+
+.btn-outline-hero:hover[b-wrbg17sh4e] {
+    background-color: #e07a5f;
+    color: #fff;
+}
+
+.info-card[b-wrbg17sh4e] {
+    border: none;
+    border-radius: 1.25rem;
+    background-color: #fffaf5;
+    box-shadow: 0 4px 14px rgba(90, 62, 43, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.info-card:hover[b-wrbg17sh4e] {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(90, 62, 43, 0.14);
+}
+
+.info-card h2[b-wrbg17sh4e] {
+    color: #5a3e2b;
+}
+
+.info-card p[b-wrbg17sh4e] {
+    color: #6b4f3a;
+}
+
+.info-icon[b-wrbg17sh4e] {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.quote[b-wrbg17sh4e] {
+    font-style: italic;
+    font-size: 1.15rem;
+    color: #8a6a55;
+}
+/* /Pages/Shared/_Layout.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-3uekm45luk] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-3uekm45luk] {
+  color: #0077cc;
+}
+
+.btn-primary[b-3uekm45luk] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-3uekm45luk], .nav-pills .show > .nav-link[b-3uekm45luk] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-3uekm45luk] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-3uekm45luk] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-3uekm45luk] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-3uekm45luk] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-3uekm45luk] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}

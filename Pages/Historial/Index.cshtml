@@ -1,0 +1,68 @@
+@page
+@model RefugioMascotas.Web.Pages.Historial.IndexModel
+@{ ViewData["Title"] = "Historial de IA"; }
+
+<h1>@ViewData["Title"]</h1>
+<p class="text-muted">
+    Información guardada y recuperada desde la base de datos SQLite (<code>refugio.db</code>, tablas
+    <code>ConsultasIA</code> y <code>Predicciones</code>). También disponible en
+    <a href="/api/consultas" target="_blank">/api/consultas</a> y <a href="/api/predicciones" target="_blank">/api/predicciones</a>.
+</p>
+
+<div class="row g-3 mb-3">
+    <div class="col-6 col-md-3"><div class="card tarjeta text-center"><div class="card-body">
+        <div class="metrica">@Model.TotalConsultas</div><div class="metrica-etiqueta">consultas a modelos de lenguaje</div>
+    </div></div></div>
+    <div class="col-6 col-md-3"><div class="card tarjeta text-center"><div class="card-body">
+        <div class="metrica">@Model.TotalPredicciones</div><div class="metrica-etiqueta">predicciones del modelo de ML</div>
+    </div></div></div>
+</div>
+
+<h2 class="h5">Consultas a modelos de lenguaje</h2>
+<div class="btn-group btn-group-sm mb-2">
+    <a asp-route-tipo="" class="btn btn-outline-secondary @(string.IsNullOrEmpty(Model.Tipo) ? "active" : "")">Todas</a>
+    <a asp-route-tipo="Documentos" class="btn btn-outline-secondary @(Model.Tipo == "Documentos" ? "active" : "")">Documentos</a>
+    <a asp-route-tipo="Publicación" class="btn btn-outline-secondary @(Model.Tipo == "Publicación" ? "active" : "")">Publicaciones</a>
+</div>
+<div class="table-responsive">
+    <table class="table table-sm small align-top">
+        <tr><th>#</th><th>Fecha</th><th>Tipo</th><th>Entrada</th><th>Respuesta</th><th>Fuentes</th><th>Modelo</th><th>ms</th><th>Estado</th></tr>
+        @foreach (var c in Model.Consultas)
+        {
+            <tr>
+                <td>@c.Id</td>
+                <td class="text-nowrap">@c.Fecha.ToString("dd/MM/yy HH:mm")</td>
+                <td>@c.Tipo</td>
+                <td>@c.Entrada</td>
+                <td style="max-width: 380px; white-space: pre-wrap">@c.Respuesta</td>
+                <td>@c.Fuentes</td>
+                <td>@c.Modelo</td>
+                <td>@c.DuracionMs</td>
+                <td>@(c.Exitosa ? "✅" : "❌")</td>
+            </tr>
+        }
+    </table>
+</div>
+
+<h2 class="h5 mt-4">Predicciones del modelo de adopción</h2>
+<div class="table-responsive">
+    <table class="table table-sm small">
+        <tr><th>#</th><th>Fecha</th><th>Mascota</th><th>Tipo</th><th>Edad</th><th>Talla</th><th>Esteril.</th><th>Nec. esp.</th><th>Cuota</th><th>Probabilidad</th><th>Clase</th></tr>
+        @foreach (var p in Model.Predicciones)
+        {
+            <tr>
+                <td>@p.Id</td>
+                <td class="text-nowrap">@p.Fecha.ToString("dd/MM/yy HH:mm")</td>
+                <td>@(p.Nombre ?? "—")</td>
+                <td>@p.Tipo</td>
+                <td>@p.Edad</td>
+                <td>@p.Tamano</td>
+                <td>@(p.Esterilizado ? "Sí" : "No")</td>
+                <td>@(p.NecesidadesEspeciales ? "Sí" : "No")</td>
+                <td>@p.Cuota.ToString("C")</td>
+                <td>@((p.Probabilidad * 100).ToString("F1")) %</td>
+                <td>@p.Clase</td>
+            </tr>
+        }
+    </table>
+</div>
